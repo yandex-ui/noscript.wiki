@@ -1,1 +1,1 @@
-Welcome to the noscript wiki!
+[API](API-docs) how it works
