@@ -1,1 +1,1 @@
-[API](API-docs) how it works
+[API](wiki/API-docs) how it works
