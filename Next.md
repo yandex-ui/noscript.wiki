@@ -25,8 +25,17 @@ noscript ver.2
     В noscript'е лэйаут описывается декларативно для каждой страницы.
     Это устраняет проблему, когда изменение метода selectName для добавления (например) новой страницы,
     ломает какую-то еще страницу.
-    **doochik**: layout зависит не только от page
+    **doochik**: layout зависит не только от page. и еще у нас есть такое динамическое вычисление
+    ```(js)
+.selectName = function(params) {
+    if (params._page != "setup") { return; }
 
+    if (params.tab && Block._info["setup-" + params.tab] ) {
+        return "setup-" + params.tab;
+    }
+    return "setup-index";
+};   
+```
   * Router.
     Решает, какой лэйаут нужно выбрать для данного урла.
     Плюс парсит урл в набор параметров.
