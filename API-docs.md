@@ -37,7 +37,7 @@
 * _constant_: есть значение поумолчанию
 
 ## no.View
-[Описание](https://github.com/pasaran/noscript/wiki/ns.View)
+[Описание](https://github.com/pasaran/noscript/blob/master/doc/ns.view.md)
 
 ## no.Box
 
