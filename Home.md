@@ -1,1 +1,1 @@
-[Документация здесь](/yandex-ui/noscript/blob/master/REAME.md)
+[Документация здесь](/yandex-ui/noscript/blob/master/README.md)
